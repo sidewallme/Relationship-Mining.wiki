@@ -23,7 +23,7 @@ Steps:
 ### Graph Modularity  
 #### Text (Osteoporosis & Calcium)
 
-[Text Clustering result {relation-id : [article id + context]}](https://github.com/sidewallme/Relationship-Mining-using-Graph-Modularity/blob/master/result/resultOfMod.csv)
+[Text Clustering result {relation-id : [article id + context]}](https://github.com/sidewallme/Relationship-Mining-using-Graph-Modularity/blob/master/result/resultOfMod.csv)  
 [Short version](https://github.com/sidewallme/Relationship-Mining-using-Graph-Modularity/blob/master/result/abstract.csv)
 
 #### Network Visualization  
