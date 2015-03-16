@@ -1,3 +1,5 @@
+Jiarui Xu 03/16/15
+
 Problems:  
 1. There are some noise text in cluster  
 2. I haven't assigned the weights yet. (will do later, as I had three midterms last week)  
