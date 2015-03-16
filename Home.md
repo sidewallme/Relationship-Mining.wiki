@@ -14,6 +14,9 @@ The nodes of the graph are the documents, all the documents are potentially link
 ### K-means  
 
 ### Graph Modularity  
+#### Text (Osteoporosis & Calcium)
+
+[Text Clustering result {relation-id : [article id + context]}](https://github.com/sidewallme/Relationship-Mining-using-Graph-Modularity/blob/master/result/resultOfMod.csv)
 
 #### Network Visualization  
 ![zoom-in](https://github.com/sidewallme/Relationship-Mining-using-Graph-Modularity/blob/master/plots/zoomin.png)
