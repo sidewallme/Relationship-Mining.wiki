@@ -7,7 +7,14 @@ Welcome to the Relationship-Mining-using-Graph-Modularity wiki!
 ### K-means Clustering  
 
 ### Modularity  
-The nodes of the graph are the documents, all the documents are potentially linked to one another, the edges have weights characterizing similarity of the linked documents. [1]  
+The nodes of the graph are the documents, all the documents are potentially linked to one another, the edges have weights characterizing similarity of the linked documents. {ADD}  
+
+Steps:  
+1. Feature selection  
+2. Context Vector and weight construction  
+3. Normalization  
+4. Adjacency Matrix by M* transpose(M)  
+5. Graph modularity algorithm (running time: O((m+n)n)) based on [3] (modify this later)  
 
 ## Results  
 
