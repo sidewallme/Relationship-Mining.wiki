@@ -29,7 +29,7 @@ The nodes of the graph are the documents, all the documents are potentially link
 
 
 ## References  
-Clauset, A., Newman, M. E., & Moore, C. (2004). Finding community structure in very large networks. Physical review E, 70(6), 066111.  
-Newman, M. E. (2006). Modularity and community structure in networks. Proceedings of the National Academy of Sciences, 103(23), 8577-8582.  
-Newman, M. E. (2004). Fast algorithm for detecting community structure in networks. Physical review E, 69(6), 066133.  
+[[1](https://github.com/sidewallme/Relationship-Mining-using-Graph-Modularity/blob/master/papers/PhysRevE.70.066111.pdf)] Clauset, A., Newman, M. E., & Moore, C. (2004). Finding community structure in very large networks. Physical review E, 70(6), 066111.  
+[[2](https://github.com/sidewallme/Relationship-Mining-using-Graph-Modularity/blob/master/papers/PNAS-2006-Newman-8577-82.pdf)] Newman, M. E. (2006). Modularity and community structure in networks. Proceedings of the National Academy of Sciences, 103(23), 8577-8582.  
+[[3](https://github.com/sidewallme/Relationship-Mining-using-Graph-Modularity/blob/master/papers/1.0309508v1.pdf)] Newman, M. E. (2004). Fast algorithm for detecting community structure in networks. Physical review E, 69(6), 066133.  
   
