@@ -1,15 +1,15 @@
-## Experimental query: "osteoporosis" & "calcium"  
+### Experimental query: "osteoporosis" & "calcium"  
 
-### K-means  
-
-
-### Spectral Clustering  
+#### K-means  
 
 
-### Hierarchical Clustering  
+#### Spectral Clustering  
 
 
-### Modularity Clustering  
+#### Hierarchical Clustering  
 
 
-### MCL
+#### Modularity Clustering  
+
+
+#### MCL
