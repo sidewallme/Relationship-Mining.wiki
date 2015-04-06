@@ -1,4 +1,4 @@
-#### <center>By Jiarui Xu (jxu57@illinois.edu) </center>
+#### By Jiarui Xu (jxu57@illinois.edu)
 ### Last time's meeting on [Modularity](https://github.com/sidewallme/Relationship-Mining/wiki)  
 
 ### Similar projects list: [link](https://github.com/sidewallme/Relationship-Mining/wiki/meeting-03.30)(keep updating)  
