@@ -1,5 +1,6 @@
 ### Last time's meeting on [Modularity](https://github.com/sidewallme/Relationship-Mining/wiki)  
 
+### Similar projects list: [link](https://github.com/sidewallme/Relationship-Mining/wiki/meeting-03.30)  
 ### Some related papers:  
 1.Use Modularity to do document clustering:  
 [Clustering and Classification in Text Collections Using Graph Modularity](https://github.com/sidewallme/Relationship-Mining/blob/master/papers/1105.5789%20(1).pdf)  
