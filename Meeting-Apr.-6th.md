@@ -1,5 +1,5 @@
 #### By Jiarui Xu (jxu57@illinois.edu)
-### Last time's meeting on [Modularity](https://github.com/sidewallme/Relationship-Mining/wiki)  
+### Last time's meeting on [Modularity](https://github.com/sidewallme/Relationship-Mining/wiki/Modularity-Clustering-(3.16-meeting))  
 
 ### Similar projects list: [link](https://github.com/sidewallme/Relationship-Mining/wiki/Similar-Projects)(keep updating)  
 ### Some related papers:  
