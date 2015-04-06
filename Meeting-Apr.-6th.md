@@ -13,7 +13,7 @@
 [PuReD-MCL: a graph-based PubMed document clustering methodology](https://github.com/sidewallme/Relationship-Mining/blob/master/papers/Bioinformatics-2008-Theodosiou-1935-41.pdf)  
 
 ### Problems from last meeting:  
-**1**.Word Frequency is not good enough to computer the similarity between two PubMed papers (direction, synonyms etc.):  
+**1**.Simple Word Frequency is not good enough to compute the similarity between two PubMed papers (direction, synonyms etc.):  
 **Solution:** Use Latent semantic analysis (LSA) or PLSA to compute the similarity, taking direction into consideration.  
 
 **2**.How to represent a cluster? What do we use to describe the relationship?  
