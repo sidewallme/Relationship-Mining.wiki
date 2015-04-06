@@ -1,3 +1,8 @@
+### Open Information Extraction  
+Link: http://openie.cs.washington.edu/  
+
+Open IE systems avoid specific nouns and verbs at all costs. The extractors are unlexicalized—formulated only in terms of syntactic tokens (e.g., part-of-speech tags) and closed-word classes (e.g., of, in, such as). Thus, Open IE extractors focus on generic ways in which relationships are expressed in English—naturally generalizing across domains.  
+
 ### Chilibot  
 Link: http://www.chilibot.net/  
 
