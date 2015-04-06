@@ -1,7 +1,7 @@
 #### By Jiarui Xu (jxu57@illinois.edu)
 ### Last time's meeting on [Modularity](https://github.com/sidewallme/Relationship-Mining/wiki/Modularity-Clustering-(3.16-meeting))  
 
-### Similar projects list: [link](https://github.com/sidewallme/Relationship-Mining/wiki/Similar-Projects)(keep updating)  
+### Similar projects list: [link](https://github.com/sidewallme/Relationship-Mining/wiki/Similar-Projects) (keep updating)  
 ### Some related papers:  
 1.Use Modularity to do document clustering:  
 [Clustering and Classification in Text Collections Using Graph Modularity](https://github.com/sidewallme/Relationship-Mining/blob/master/papers/1105.5789%20(1).pdf)  
