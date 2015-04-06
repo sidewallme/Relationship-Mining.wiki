@@ -27,6 +27,6 @@
 >Consequently, a ranked list of terms is generated, according to these scores.  
 
 ### Proposal:
-**1**:Use modified LSA to computer the text similarity (as weight of the edge between nodes)  
+**1**:Use modified LSA to compute the text similarity (as weight of the edge between nodes)  
 **2**:Use [Fast Algorithm](https://github.com/sidewallme/Relationship-Mining/blob/master/papers/1.0309508v1.pdf) to clustering the nodes into different clusters  
 **3**:Use Paper[[3](https://github.com/sidewallme/Relationship-Mining/blob/master/papers/Bioinformatics-2008-Theodosiou-1935-41.pdf)]'s method on annotating the clusters  
