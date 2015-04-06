@@ -19,8 +19,9 @@
 **2**.How to represent a cluster? What do we use to describe the relationship?  
 **Solution:** Paper[[3](https://github.com/sidewallme/Relationship-Mining/blob/master/papers/Bioinformatics-2008-Theodosiou-1935-41.pdf)] provides a way: 
 > Each cluster and included documents are annotated using the document titles and a selected number of MeSH terms and chemical substances.  
-
 >The scoring is based on TF.IDF (Text Frequency–Inverse Document Frequency) (Manning and Schutze, 1999), which expresses the specificity and the coverage that the terms confer to the clusters. Specificity corresponds to in-cluster frequency, i.e. the probability of a term to belong to a cluster of interest. Coverage corresponds to out-cluster frequency, i.e. the probability of a term to belong to any other cluster. The score is the product of the in-cluster and the out-cluster probability.  
+>(Formulas and detailed algorithm is in Paper[[3](https://github.com/sidewallme/Relationship-Mining/blob/master/papers/Bioinformatics-2008-Theodosiou-1935-41.pdf)]  
+>Consequently, a ranked list of terms is generated, according to these scores.  
 
 ### Proposal:
 **1**:Use modified LSA to computer the text similarity (as weight of the edge between nodes)  
