@@ -30,3 +30,9 @@
 **1**:Use modified LSA to compute the text similarity (as weight of the edge between nodes)  
 **2**:Use [Fast Algorithm](https://github.com/sidewallme/Relationship-Mining/blob/master/papers/1.0309508v1.pdf) to clustering the nodes into different clusters  
 **3**:Use Paper[[3](https://github.com/sidewallme/Relationship-Mining/blob/master/papers/Bioinformatics-2008-Theodosiou-1935-41.pdf)]'s method on annotating the clusters  
+
+___
+## Relationship Mining from Cluster
+1. Pre-Set relations (cause, is the treatment of, make ...)  
+2. POS tagging on sentences and find co-occurrence of two entities  
+3. Map verb/noun in sentences to our pre-set relations  
