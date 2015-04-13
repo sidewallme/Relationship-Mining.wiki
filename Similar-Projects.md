@@ -1,3 +1,13 @@
+### TCS PubMed Explorer
+Link: https://tpx.atc.tcs.com/index.jsp  
+Paper: http://www.ncbi.nlm.nih.gov/pubmed/22829734  
+
+### Alchemy 
+Link: http://www.alchemyapi.com/products/demo/alchemylanguage  (demo)  
+
+Not about PubMed, but it can extract entities relationship.  
+
+
 ### Open Information Extraction  
 Link: http://openie.cs.washington.edu/  
 
