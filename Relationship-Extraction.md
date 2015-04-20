@@ -37,9 +37,28 @@
         Parsing result: 
         Relationship: [diabetes-compromised, [factor-compromised], insulin-factor]  
 
+##### 3. Avoid non-dependency Relation  
 
+###### Example: She was diagnosed with diabetes in 2005 and takes insulin since 2007  
 
+###### This Algorithm:  
 
+        Parsing result: 
+          nsubjpass(diagnosed-3, She-1)
+          auxpass(diagnosed-3, was-2)
+          root(ROOT-0, diagnosed-3)
+          prep(diagnosed-3, with-4)
+          pobj(with-4, diabetes-5)
+          prep(diabetes-5, in-6)
+          pobj(in-6, 2005-7)
+          cc(diagnosed-3, and-8)
+          conj(diagnosed-3, takes-9)
+          dobj(takes-9, insulin-10)
+          prep(takes-9, since-11)
+          pobj(since-11, 2007-12)
+
+###### OPENIE:  
+        takes (which is wrong)  
 
 ###  Appendix
 Dependency Types:  
