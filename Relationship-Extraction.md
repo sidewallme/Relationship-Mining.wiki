@@ -41,6 +41,7 @@
 
 
 
+###  Appendix
 Dependency Types:  
 
     Bell, based in Los Angeles, makes and distributes electronic, computer and building products  
@@ -62,7 +63,10 @@ Dependency Types:
 
 
 
-_
+###### Sample dependency list 
+
+    insulin-like growth factor 1 (igf-1) is considered to be an "essential surviving factor", the level and function of which are compromised in diabetes    
+
 amod(factor-3, insulin-like-1)
 nn(factor-3, growth-2)
 root(ROOT-0, factor-3)
