@@ -23,6 +23,7 @@ Advantages Over OPENIE:
 
 1. Use grammar, instead of simply finding verbs  
 
+
     Example:  Type II diabetes is insulin resistance  
     This Algorithm:  
         Parsing result: [nn(diabetes-3, Type-1), nn(diabetes-3, II-2), nsubj(resistance-6, diabetes-3), cop(resistance-6, is-4), nn(resistance-6, insulin-5), root(ROOT-0, resistance-6)]  
