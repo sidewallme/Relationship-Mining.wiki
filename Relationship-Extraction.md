@@ -62,5 +62,27 @@ Dependency Types:
 
 
 
-
-
+_
+amod(factor-3, insulin-like-1)
+nn(factor-3, growth-2)
+root(ROOT-0, factor-3)
+nsubjpass(considered-9, 1-4)
+dep(1-4, igf-1-6)
+auxpass(considered-9, is-8)
+rcmod(factor-3, considered-9)
+aux(factor-16, to-10)
+cop(factor-16, be-11)
+det(factor-16, an-12)
+amod(factor-16, essential-14)
+nn(factor-16, surviving-15)
+xcomp(considered-9, factor-16)
+det(level-20, the-19)
+conj(factor-16, level-20)
+cc(factor-16, and-21)
+conj(factor-16, function-22)
+prep(factor-3, of-23)
+nsubjpass(compromised-26, which-24)
+auxpass(compromised-26, are-25)
+pcomp(of-23, compromised-26)
+prep(compromised-26, in-27)
+pobj(in-27, diabetes-28)
