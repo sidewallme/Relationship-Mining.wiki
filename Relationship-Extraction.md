@@ -32,10 +32,10 @@ Advantages Over OPENIE:
 
 2. Ability to extract relation from complex sentences  
 
-    Example:  Type II diabetes is insulin resistance  
+    Example:  insulin-like growth factor 1 (igf-1) is considered to be an "essential surviving factor", the level and function of which are compromised in diabetes    
     This Algorithm:   
         Parsing result: 
-        Relationship: 
+        Relationship: [diabetes-compromised, [factor-compromised], insulin-factor]  
 
 
 
