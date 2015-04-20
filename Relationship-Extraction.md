@@ -10,8 +10,8 @@ For each sentence S in sentences:
     S.relationSet = Extract(L)  
 Clustering on S.relationSet  
 
-Function Extract(L):  
-    Find term: [Entity1, Entity2]  % First Order  
-    Find terms: [Entity1, Term1], [Entity2, Term1]  % Second Order
-    Find terms: [Entity1, Term1], [Entity2, Term2], [Term1, Term2]  % Third Order  
-    Find terms: [Entity1, Term1], [Entity2, Term2], [Term1, Term3], [Term4, Term2] % Fourth Order  
+    Function Extract(L):  
+        Find term: [Entity1, Entity2]  % First Order  
+        Find terms: [Entity1, Term1], [Entity2, Term1]  % Second Order
+        Find terms: [Entity1, Term1], [Entity2, Term2], [Term1, Term2]  % Third Order  
+        Find terms: [Entity1, Term1], [Entity2, Term2], [Term1, Term3], [Term4, Term2] % Fourth Order  
