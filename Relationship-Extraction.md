@@ -4,6 +4,7 @@ Previous ways:
 3. Build context vectors based on frequency and clustering  
 
 Algorithm based on dependencies:  
+
     Search for sentences as all possible relationships  
     For each sentence S in sentences:  
         Parse S in dependencies, get list L  
