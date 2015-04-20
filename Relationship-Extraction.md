@@ -11,6 +11,7 @@ Algorithm based on dependencies:
         S.relationSet = Extract(L)  
     Clustering on S.relationSet  
 
+Core Part:  
     Function Extract(L):  
         Find term: [Entity1, Entity2]  % First Order  
         Find terms: [Entity1, Term1], [Entity2, Term1]  % Second Order
