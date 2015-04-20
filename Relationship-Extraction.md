@@ -1,9 +1,9 @@
-Previous ways:  
+### Previous ways:  
 1. Search for sentences as all possible relationships  
 2. Select high frequency words from the sentences as feature set  
 3. Build context vectors based on frequency and clustering  
 
-Algorithm based on dependencies:  
+### Algorithm based on dependencies:  
 
     Search for sentences as all possible relationships  
     For each sentence S in sentences:  
@@ -11,7 +11,7 @@ Algorithm based on dependencies:
         S.relationSet = Extract(L)  
     Clustering on S.relationSet  
 
-Core Part:  
+### Core Part:  
 
     Function Extract(L):  
         Find term: [Entity1, Entity2]  % First Order  
@@ -19,22 +19,21 @@ Core Part:
         Find terms: [Entity1, Term1], [Entity2, Term2], [Term1, Term2]  % Third Order  
         Find terms: [Entity1, Term1], [Entity2, Term2], [Term1, Term3], [Term4, Term2] % Fourth Order  
 
-Advantages Over OPENIE:  
+### Advantages Over OPENIE:  
 
-1. Use grammar, instead of simply finding verbs  
+##### 1. Use grammar, instead of simply finding verbs  
 
-    
-    Example:  Type II diabetes is insulin resistance  
-    This Algorithm:  
+###### Example:  Type II diabetes is insulin resistance  
+###### This Algorithm:  
     Parsing result: [nn(diabetes-3, Type-1), nn(diabetes-3, II-2), nsubj(resistance-6, diabetes-3), cop(resistance-6, is-4), nn(resistance-6, insulin-5), root(ROOT-0, resistance-6)]  
     Relationship: nsubj[diabetes, resistance], nn[insulin, resistance]  
-    OPENIE return:  
+###### OPENIE return:  
     is (which is wrong)  
     
-2. Ability to extract relation from complex sentences  
+##### 2. Ability to extract relation from complex sentences  
 
-    Example:  insulin-like growth factor 1 (igf-1) is considered to be an "essential surviving factor", the level and function of which are compromised in diabetes    
-    This Algorithm:   
+###### Example:  insulin-like growth factor 1 (igf-1) is considered to be an "essential surviving factor", the level and function of which are compromised in diabetes    
+###### This Algorithm:   
         Parsing result: 
         Relationship: [diabetes-compromised, [factor-compromised], insulin-factor]  
 
